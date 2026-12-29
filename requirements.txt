@@ -1,0 +1,8 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+paramiko>=3.4
+cryptography>=42.0
+apscheduler>=3.10
+python-multipart>=0.0.9
+pydantic>=2.6
+pymysql>=1.1
